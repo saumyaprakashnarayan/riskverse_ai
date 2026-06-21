@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ayush Gupta",
+      "email": "customer@demo.com",
+      "password": "$2a$10$NBB15wdqzp0qbjigq9xlVuy9r55PoNOMSn/hqlKbP63cfP3OuY0Lq",
+      "role": "customer",
+      "city": "Kanpur",
+      "createdAt": "2026-06-12T15:34:12.163Z"
+    },
+    {
+      "id": "2",
+      "name": "Reliance General Insurance",
+      "email": "insurer@demo.com",
+      "password": "$2a$10$NBB15wdqzp0qbjigq9xlVuy9r55PoNOMSn/hqlKbP63cfP3OuY0Lq",
+      "role": "insurer",
+      "company": "Reliance General Insurance",
+      "contactPerson": "Rahul Sharma",
+      "createdAt": "2026-06-12T15:34:12.163Z"
+    },
+    {
+      "id": "1781279146365",
+      "name": "Ayush",
+      "email": "ayushgupta123111@gmail.com",
+      "password": "$2a$10$AOjGA.xmziCYWD.xlDVwluBrNvERy64tfvZf/eG8ebnSudLuzj0pG",
+      "role": "customer",
+      "city": "Kanpur",
+      "createdAt": "2026-06-12T15:45:46.362Z"
+    },
+    {
+      "id": "1781422370883",
+      "name": "saumya",
+      "email": "saumya@gmail.com",
+      "password": "$2a$10$Ely4rhz7dIomZ.vgd2YlceBX9MU/gTnAfldhkpNGxJljVn7QumSau",
+      "role": "customer",
+      "city": "Delhi",
+      "createdAt": "2026-06-14T07:32:50.879Z"
+    }
+  ]
+}
